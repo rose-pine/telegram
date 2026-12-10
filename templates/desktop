@@ -21,7 +21,7 @@ imageBg: #000000 // image background fallback (when photo size is less than mini
 imageBgTransparent: #FFFFFF // image background when displaying an image with opacity where no opacity is needed
 activeButtonBg: $($pine|$pine|$rose) // default active button background
 activeButtonBgOver: $($pine|$pine|$rose) // default active button background with mouse over
-activeButtonBgRipple: $highlightMed45 // default active button ripple effect
+activeButtonBgRipple: $highlightMed/27 // default active button ripple effect
 activeButtonFg: windowFgActive // default active button text
 activeButtonFgOver: activeButtonFg // default active button text with mouse over
 activeButtonSecondaryFg: windowFg // default active button additional text (selected messages counter in forward / delete buttons)
@@ -260,23 +260,23 @@ msgInBg: windowBg // inbox message background
 msgInBgSelected: $highlightMed // inbox selected message background (and background of selected text in those messages)
 msgOutBg: $overlay // outbox message background
 msgOutBgSelected: $muted // outbox selected message background (and background of selected text in those messages)
-msgSelectOverlay: $iris9A // overlay which is filling the media parts of selected messages (like in selected photo message)
-msgStickerOverlay: $iris7F // overlay which is filling the selected sticker message
+msgSelectOverlay: $iris/60 // overlay which is filling the media parts of selected messages (like in selected photo message)
+msgStickerOverlay: $iris/50 // overlay which is filling the selected sticker message
 msgInServiceFg: windowActiveTextFg // inbox message information text (like information about a forwarded message original sender)
 msgInServiceFgSelected: windowActiveTextFg // inbox selected message information text (like information about a forwarded message original sender)
 msgOutServiceFg: $iris // outbox message information text (like information about a forwarded message original sender)
 msgOutServiceFgSelected: msgOutServiceFg // outbox message information text (like information about a forwarded message original sender)
 msgInShadow: $overlay // inbox message shadow (below the bubble)
 msgInShadowSelected: msgInShadow // inbox selected message shadow (below the bubble)
-msgOutShadow: $overlay88 // outbox message shadow (below the bubble)
+msgOutShadow: $overlay/53 // outbox message shadow (below the bubble)
 msgOutShadowSelected: msgOutShadow // outbox selected message shadow (below the bubble)
 msgInDateFg: $muted // inbox message time text
 msgInDateFgSelected: msgInDateFg // inbox selected message time text
 msgOutDateFg: $muted // outbox message time text
 msgOutDateFgSelected: $muted // outbox selected message time text
 msgServiceFg: windowFgActive // service message text (like date dividers or service message about the group title being changed)
-msgServiceBg: $muted7F // service message background (like in a service message about group title being changed) (adjusted)
-msgServiceBgSelected: $mutedA2 // service message selected text background (like in a service message about group title being changed) (adjusted)
+msgServiceBg: $muted/47 // service message background (like in a service message about group title being changed) (adjusted)
+msgServiceBgSelected: $muted/63 // service message selected text background (like in a service message about group title being changed) (adjusted)
 msgInReplyBarColor: activeLineFg // inbox message reply outline
 msgInReplyBarSelColor: activeLineFg // inbox selected message reply outline
 msgOutReplyBarColor: historyOutIconFg // outbox message reply outline
